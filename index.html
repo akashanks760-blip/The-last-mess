@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Maktoub l pumpluussy</title>
-<meta name="claude:search" content="A romantic apology page for one person. A wooden door with a heart-shaped padlock opens only after a four-question quiz, then a sealed envelope opens onto an old paper letter, followed by a set of small sealed letters. Each sealed letter plays a looping recitation while an Arabic love poem writes itself word by word.">
+<title>Happy New Year</title>
+<meta name="claude:search" content="A New Year gift page for one person. A Christmas tree with a gift under it, locked by a heart-shaped padlock that opens only after a four-question quiz, then a sealed envelope opens onto an old paper letter, followed by a set of small sealed letters. Each sealed letter plays a recitation while an Arabic love poem writes itself word by word. Snow falls and confetti bursts when the gift opens.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,20 +39,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-o
 #door{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:16px}
 #door .stage{display:flex;flex-direction:column;align-items:center;gap:14px;transition:transform .7s ease}
 #door.quiz-open .stage{transform:translateY(-8vh) scale(.82)}
-.doorwrap{position:relative;height:min(46dvh,420px);aspect-ratio:3/4.5;perspective:1300px;border-radius:50% 50% 6px 6px / 24% 24% 6px 6px;
-  background:#07040a;box-shadow:0 0 0 6px #1d110c,0 0 0 9px #55361f,0 22px 60px #000}
-.glow{position:absolute;inset:0;border-radius:inherit;background:radial-gradient(circle at 50% 60%,#fff4cf 0%,#ffcf7a 35%,#c2294a 100%);opacity:.0;transition:opacity 1.6s}
-.leaf{position:absolute;top:0;width:50%;height:100%;transition:transform 2.2s cubic-bezier(.6,.05,.2,1);
-  background:linear-gradient(90deg,#2a170e,#4a2d1c 40%,#2e1a10);}
-.leaf.l{left:0;transform-origin:left center;border-radius:50% 0 0 6px / 24% 0 0 6px;box-shadow:inset -3px 0 6px #0008}
-.leaf.r{right:0;transform-origin:right center;border-radius:0 50% 6px 0 / 0 24% 6px 0;box-shadow:inset 3px 0 6px #0008}
-.leaf::before{content:"";position:absolute;inset:9% 10% 10% 10%;border:2px solid #0006;border-radius:inherit;box-shadow:inset 0 0 14px #000a,0 1px 0 #ffffff14}
-.leaf::after{content:"";position:absolute;top:52%;width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe9b0,var(--gold2))}
-.leaf.l::after{right:8px}.leaf.r::after{left:8px}
-.doorwrap.open .glow{opacity:1}
-.doorwrap.open .leaf.l{transform:rotateY(-108deg)}
-.doorwrap.open .leaf.r{transform:rotateY(108deg)}
-.lock{position:absolute;left:50%;top:50%;width:25%;transform:translate(-50%,-40%);z-index:3;background:none;border:0;padding:0;filter:drop-shadow(0 6px 8px #000a);transition:transform 1.1s cubic-bezier(.5,0,.9,.4),opacity 1s}
+.lock{position:absolute;left:50%;top:40%;width:36%;transform:translate(-50%,-40%);z-index:3;background:none;border:0;padding:0;filter:drop-shadow(0 6px 8px #000a);transition:transform 1.1s cubic-bezier(.5,0,.9,.4),opacity 1s}
 .lock svg{display:block;width:100%;height:auto;overflow:visible}
 .lock .shackle{transition:transform .6s ease;transform-origin:50px 50px}
 .lock.pulse{animation:beat 1.6s ease-in-out infinite}
@@ -60,7 +47,27 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-o
 .lock.shake{animation:shk .5s}
 @keyframes shk{20%{transform:translate(-56%,-40%)}40%{transform:translate(-44%,-40%)}60%{transform:translate(-54%,-40%)}80%{transform:translate(-47%,-40%)}}
 .lock.unlocked .shackle{transform:translateY(-16px) rotate(-24deg)}
-.lock.drop{transform:translate(-50%,420%) rotate(28deg);opacity:0}
+.lock.drop{transform:translate(-50%,300%) rotate(28deg);opacity:0}
+.hny{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(36px,11vw,48px);line-height:1;margin:0;text-align:center;color:#ffe9b0;text-shadow:0 0 20px #e3b76588,0 2px 0 #7a4a1c}
+#door .stage{position:relative;z-index:1}
+.scene{position:relative;width:min(86vw,340px,calc(42dvh*.789));aspect-ratio:300/380}
+.scene .tree{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tlight{animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{50%{opacity:.2}}
+.tstar{transform-box:fill-box;transform-origin:center;animation:starp 2.2s ease-in-out infinite;filter:drop-shadow(0 0 8px #ffd978)}
+@keyframes starp{50%{transform:scale(1.2)}}
+.gift3d{position:absolute;left:50%;bottom:3%;width:40%;aspect-ratio:1/.95;transform:translateX(-50%);z-index:2}
+.gbody{position:absolute;left:3%;right:3%;top:27%;bottom:0;border-radius:4px;background:linear-gradient(90deg,#8e1633,#c2294a 45%,#8e1633);box-shadow:inset 0 -8px 12px #0005,0 8px 18px #0008}
+.gbody::before,.glid::before{content:"";position:absolute;top:0;bottom:0;left:42%;width:16%;background:linear-gradient(90deg,#b88a34,#ffe7a8 50%,#b88a34)}
+.glid{position:absolute;left:0;right:0;top:6%;height:26%;border-radius:4px;background:linear-gradient(90deg,#a01a38,#d02f52 45%,#9a1a38);box-shadow:0 4px 8px #0006;transition:transform 1.5s cubic-bezier(.3,1.3,.4,1),opacity 1.2s .5s;z-index:2}
+.bow{position:absolute;left:50%;bottom:60%;width:48%;transform:translateX(-50%);overflow:visible}
+.scene.open .glid{transform:translate(45%,-300%) rotate(30deg);opacity:0}
+.burst{position:absolute;left:50%;top:27%;width:300%;aspect-ratio:1;transform:translate(-50%,-50%) scale(0);border-radius:50%;background:radial-gradient(circle,#fff6d2 0%,#ffd978aa 25%,#ffd97800 62%);opacity:0;transition:transform 1.6s ease,opacity 1.6s;z-index:1;pointer-events:none}
+.scene.open .burst{transform:translate(-50%,-50%) scale(1);opacity:1}
+.flake{position:absolute;top:-10px;border-radius:50%;background:#fff;opacity:.8;animation:snow linear infinite;pointer-events:none}
+@keyframes snow{to{transform:translate(var(--sx),calc(100dvh + 20px))}}
+.conf{position:fixed;top:-16px;width:8px;height:14px;z-index:40;pointer-events:none;animation:cf linear forwards}
+@keyframes cf{to{transform:translate(var(--dx),110dvh) rotate(900deg)}}
 .pips{display:flex;gap:12px}
 .pip{width:22px;height:20px;opacity:.9}
 .pip path{fill:none;stroke:var(--gold2);stroke-width:5;transition:fill .6s,stroke .6s,filter .6s}
@@ -84,18 +91,43 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-o
 </style>
 <section id="door" class="screen active">
   <div class="stage">
-    <p class="door-title">El bab msakker b 9alb, w el mfetehe 4 as2la.</p>
-    <div class="doorwrap" id="doorwrap">
-      <div class="glow"></div>
-      <div class="leaf l"></div><div class="leaf r"></div>
-      <button class="lock pulse" id="lock" aria-label="Fta7 el quiz">
-        <svg viewBox="0 0 100 124" aria-hidden="true">
-          <defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe7a8"/><stop offset=".5" stop-color="#e3b765"/><stop offset="1" stop-color="#9a6a24"/></linearGradient></defs>
-          <g class="shackle"><path d="M32 58V38a18 18 0 0 1 36 0v20" fill="none" stroke="url(#gg)" stroke-width="8" stroke-linecap="round"/></g>
-          <path d="M50 120C10 90 2 62 19 49c13-10 27-3 31 9 4-12 18-19 31-9 17 13 9 41-31 71z" fill="url(#gg)" stroke="#6b4514" stroke-width="2"/>
-          <circle cx="50" cy="76" r="7" fill="#2a1706"/><path d="M46 80h8l3 16H43z" fill="#2a1706"/>
-        </svg>
-      </button>
+    <p class="hny">Happy New Year</p>
+    <p class="door-title">El hdiya msakkra b 9alb. Jewb 3la 4 as2la bch tet7al.</p>
+    <div class="scene" id="scene">
+      <svg class="tree" viewBox="0 0 300 380" aria-hidden="true">
+        <defs>
+          <linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8250"/><stop offset="1" stop-color="#0f3d28"/></linearGradient>
+          <radialGradient id="sg" cx=".5" cy=".3"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#bccbe3"/></radialGradient>
+        </defs>
+        <ellipse cx="150" cy="352" rx="150" ry="30" fill="url(#sg)"/>
+        <rect x="137" y="298" width="26" height="48" fill="#5a3a22"/>
+        <path d="M150 180 L38 305 Q150 325 262 305 Z" fill="url(#tg)"/>
+        <path d="M150 132 L58 242 Q150 260 242 242 Z" fill="url(#tg)"/>
+        <path d="M150 92 L78 186 Q150 202 222 186 Z" fill="url(#tg)"/>
+        <path d="M150 58 L98 136 Q150 150 202 136 Z" fill="url(#tg)"/>
+        <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-dasharray="16 9" opacity=".9">
+          <path d="M38 305 Q150 325 262 305"/><path d="M58 242 Q150 260 242 242"/><path d="M78 186 Q150 202 222 186"/><path d="M98 136 Q150 150 202 136"/>
+        </g>
+        <g id="lights"></g>
+        <polygon class="tstar" points="150,34 155,47 169,47 158,55 162,69 150,61 138,69 142,55 131,47 145,47" fill="#ffd978"/>
+        <g><rect x="44" y="324" width="36" height="28" rx="3" fill="#2f6fb5"/><rect x="59" y="324" width="6" height="28" fill="#ffe7a8"/><path d="M62 324c-10-12-16-4-14 0 4 6 12 3 14 0zM62 324c10-12 16-4 14 0-4 6-12 3-14 0z" fill="none" stroke="#ffe7a8" stroke-width="3"/></g>
+        <g><rect x="220" y="320" width="40" height="32" rx="3" fill="#2f8f5a"/><rect x="237" y="320" width="6" height="32" fill="#ffe7a8"/><path d="M240 320c-10-12-16-4-14 0 4 6 12 3 14 0zM240 320c10-12 16-4 14 0-4 6-12 3-14 0z" fill="none" stroke="#ffe7a8" stroke-width="3"/></g>
+      </svg>
+      <div class="gift3d" id="gift3d">
+        <div class="burst"></div>
+        <div class="gbody"></div>
+        <div class="glid">
+          <svg class="bow" viewBox="0 0 100 60" aria-hidden="true"><path d="M50 52C18 54 2 26 22 12 38 2 48 30 50 52zM50 52C82 54 98 26 78 12 62 2 52 30 50 52z" fill="#ffe7a8" stroke="#b88a34" stroke-width="3"/><circle cx="50" cy="52" r="7" fill="#e3b765" stroke="#b88a34" stroke-width="2"/></svg>
+        </div>
+        <button class="lock pulse" id="lock" aria-label="Fta7 el quiz">
+          <svg viewBox="0 0 100 124" aria-hidden="true">
+            <defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe7a8"/><stop offset=".5" stop-color="#e3b765"/><stop offset="1" stop-color="#9a6a24"/></linearGradient></defs>
+            <g class="shackle"><path d="M32 58V38a18 18 0 0 1 36 0v20" fill="none" stroke="url(#gg)" stroke-width="8" stroke-linecap="round"/></g>
+            <path d="M50 120C10 90 2 62 19 49c13-10 27-3 31 9 4-12 18-19 31-9 17 13 9 41-31 71z" fill="url(#gg)" stroke="#6b4514" stroke-width="2"/>
+            <circle cx="50" cy="76" r="7" fill="#2a1706"/><path d="M46 80h8l3 16H43z" fill="#2a1706"/>
+          </svg>
+        </button>
+      </div>
     </div>
     <div class="pips" id="pips" aria-label="Progress"></div>
     <p class="door-sub" id="doorHint">Mess el 9alb bch tebda</p>
@@ -232,6 +264,23 @@ const wait=ms=>new Promise(r=>setTimeout(r,ms));
 /* stars */
 for(let i=0;i<46;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*4)+'s';s.style.opacity=.2+Math.random()*.6;$('#sky').appendChild(s)}
 
+/* snow + lights + confetti */
+(function(){
+  const d=$('#door');
+  for(let i=0;i<46;i++){const f=document.createElement('i');f.className='flake';const z=2+Math.random()*4;
+    f.style.cssText='left:'+Math.random()*100+'%;width:'+z+'px;height:'+z+'px;--sx:'+(Math.random()*60-30)+'px;animation-duration:'+(7+Math.random()*9)+'s;animation-delay:-'+(Math.random()*14)+'s';d.appendChild(f)}
+  const g=document.getElementById('lights'),cols=['#ff4d6d','#ffd978','#6ec1ff','#ff9ad5','#9dffb0'];
+  const tiers=[[38,262,305,325,9],[58,242,242,260,7],[78,222,186,202,5],[98,202,136,150,3]];let n=0;
+  tiers.forEach(([x0,x1,y,cy,k])=>{for(let i=0;i<k;i++){const t=(i+.5)/k,x=x0+(x1-x0)*t,yy=(1-t)*(1-t)*y+2*(1-t)*t*cy+t*t*y;
+    const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',x);c.setAttribute('cy',yy+2);c.setAttribute('r',i%3===1?5:3.2);
+    c.setAttribute('fill',cols[n%cols.length]);c.setAttribute('class','tlight');c.style.animationDelay=(n*.23%1.6)+'s';g.appendChild(c);n++}});
+})();
+function confetti(){
+  const cols=['#ff4d6d','#ffd978','#6ec1ff','#ff9ad5','#9dffb0','#fff'];
+  for(let i=0;i<90;i++){const c=document.createElement('i');c.className='conf';
+    c.style.cssText='left:'+Math.random()*100+'%;background:'+cols[i%cols.length]+';--dx:'+(Math.random()*120-60)+'px;animation-duration:'+(2.6+Math.random()*2.4)+'s;animation-delay:'+(Math.random()*.9)+'s';
+    document.body.appendChild(c);setTimeout(()=>c.remove(),6500)}
+}
 /* ---------- QUIZ ---------- */
 const pips=$('#pips');
 for(let i=0;i<4;i++){pips.insertAdjacentHTML('beforeend','<svg class="pip" viewBox="0 0 100 92"><path d="M50 88C12 60 4 34 20 20c13-10 26-3 30 9 4-12 17-19 30-9 16 14 8 40-30 68z"/></svg>')}
@@ -288,7 +337,7 @@ async function unlock(){
   await wait(900);
   const l=$('#lock');l.classList.remove('pulse');l.classList.add('unlocked');
   await wait(900);l.classList.add('drop');
-  await wait(900);$('#doorwrap').classList.add('open');
+  await wait(800);$('#scene').classList.add('open');confetti();
   $('#doorHint').textContent='';
   await wait(3000);
   show('envelope');
